@@ -1,0 +1,80 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>MYNOTE - FORMAT LD CASA</title>
+
+    <link rel="stylesheet"
+          href="assets/css/ld-casa.css">
+</head>
+<body>
+
+    <main class="container">
+
+        <header class="header">
+            <div>
+                <div class="brand">MYNOTE</div>
+                <h1>FORMAT LD CASA</h1>
+                <p>Quick Format Generator</p>
+            </div>
+
+            <div class="clock-box">
+                <span>GMT +7</span>
+                <strong id="current-date">--</strong>
+                <div id="current-time">--:--:--</div>
+            </div>
+        </header>
+
+        <nav class="tabs">
+            <button class="tab active"
+                    data-tab="SYDNEY">
+                SYDNEY
+            </button>
+
+            <button class="tab"
+                    data-tab="SINGAPORE">
+                SINGAPORE
+            </button>
+
+            <button class="tab"
+                    data-tab="PCSO">
+                PCSO
+            </button>
+
+            <button class="tab"
+                    data-tab="HONGKONG">
+                HONGKONG
+            </button>
+        </nav>
+
+        <div id="format-content"></div>
+
+        <section class="image-section">
+
+            <div class="section-heading">
+                <h2>LIVE DRAW IMAGES</h2>
+                <span>Original Images</span>
+            </div>
+
+            <div id="image-grid"
+                 class="image-grid"></div>
+
+        </section>
+
+        <footer>
+            MYNOTE &copy; 2026
+        </footer>
+
+    </main>
+
+    <div id="toast" class="toast"
+         role="status" aria-live="polite"></div>
+
+    <script src="assets/js/ld-casa.js"></script>
+
+</body>
+</html>
